@@ -8,7 +8,7 @@ export default function Skills() {
 
   return (
     <div>
-      <h2>Skills</h2>
+      <h3>Add your Skills</h3>
 
       <input name="skill" onChange={(e)=>setSkill(e.target.value)} />
 

@@ -14,7 +14,7 @@ export default function Education() {
 
   return (
     <div>
-      <h2>Education</h2>
+      <h3>Add your Education Details</h3>
 
       <input name="courseName" onChange={(e)=>setEdu({...edu, courseName:e.target.value})}/>
       <input name="completionYear" onChange={(e)=>setEdu({...edu, completionYear:e.target.value})}/>

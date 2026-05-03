@@ -13,7 +13,7 @@ export default function Projects() {
 
   return (
     <div>
-      <h2>Projects</h2>
+      <h3>Add your Projects</h3>
 
       <input name="projectName" onChange={(e)=>setProj({...proj, projectName:e.target.value})}/>
       <input name="techStack" onChange={(e)=>setProj({...proj, techStack:e.target.value})}/>

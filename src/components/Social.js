@@ -8,7 +8,7 @@ export default function Social() {
 
   return (
     <div>
-      <h2>Social</h2>
+      <h3>Add your Social Media Links</h3>
 
       <input name="Social" onChange={(e)=>setSocial(e.target.value)} />
 
